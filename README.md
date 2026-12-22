@@ -58,7 +58,3 @@ Kod jest pisany pod **SFML 2.x** (nie zadziała bez przeróbek na nowszym SFML 3
      - dla `Release`: `sfml-graphics.lib;sfml-window.lib;sfml-system.lib;`
 4. Zbuduj projekt (`Ctrl + Shift + B`), a potem skopiuj z `C:\SFML\bin` trzy pliki DLL (`sfml-graphics-d-2.dll`, `sfml-window-d-2.dll`, `sfml-system-d-2.dll` — albo wersje bez `-d-` dla Release) bezpośrednio do folderu z wygenerowanym `Arkanoid.exe`, czyli np. `x64\Debug\`. Bez tego wyskoczy błąd o brakujących bibliotekach.
 5. Odpal przez `Ctrl + F5`.
-
-## Jedna rzecz do poprawki w przyszłości
-
-Zapis pod `F5` pamięta sam układ planszy, pozycję paletki i piłki, ale nie zapisuje jeszcze aktualnie zdobytych punktów z przerwanej gry.
